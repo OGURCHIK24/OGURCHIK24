@@ -8,6 +8,8 @@ A personal task tracker that collects Telegram conversations, extracts commitmen
 
 **Stack** · Telegram Bot API, Apps Script, Google Sheets, ChatGPT, Jira, Google Calendar
 
+[Apps Script worker](source/tg-night-reference/README.md)
+
 ### MusicClub Vote
 
 A Telegram Mini App that lets club members choose one of four visual options in each of six rounds. A Cloudflare Worker serves the app and processes submissions, with D1 storing votes for results and CSV export.
@@ -56,7 +58,7 @@ Hackathon work on Python backends for voice skills for Yandex Alice, including f
 
 **Stack** · Python, Flask, Requests, PostgreSQL
 
-**Danetki** · An early Python/Flask implementation of a voice riddle game for Alice. The available archive is a legacy revision.
+**[Danetki](cases/danetki/README.md)** · An early Python/Flask implementation of a voice riddle game for Alice. The available archive is a legacy revision.
 
 ### Habit Tracker
 
