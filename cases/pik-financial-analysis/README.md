@@ -13,3 +13,7 @@ At the base assumptions shown in the presentation, the model estimated NPV of RU
 ## Materials
 
 The original deliverables are a financial model in Excel and a presentation covering the assumptions, comparables, cash-flow forecasts, and sensitivity analysis. The values above are outputs of the course model.
+
+- [Download the Excel model](financial-model.xlsx)
+  
+The public copy replaces a local path in an external workbook link with a placeholder filename. The other workbook parts, including its formulas and cached values, are unchanged.
