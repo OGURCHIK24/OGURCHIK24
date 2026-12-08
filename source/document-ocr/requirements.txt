@@ -1,0 +1,13 @@
+huggingface-hub
+jupyterlab
+Levenshtein
+matplotlib
+numpy
+opencv-python
+pandas
+Pillow
+scikit-learn
+torch>=2.6
+torchvision
+tqdm
+
